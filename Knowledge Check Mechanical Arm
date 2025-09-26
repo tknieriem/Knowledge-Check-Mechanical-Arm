@@ -1,0 +1,11 @@
+start
+  power on mechanical arm
+  lower pen to paper
+  move right 1 inch
+  raise pen from paper 
+  turn 90 degrees
+  lower pen to paper
+  draw circle clockwise 1 inch in diameter
+  raise pen from paper
+  power off mechanical arm
+end
